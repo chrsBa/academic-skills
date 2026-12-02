@@ -1,0 +1,12 @@
+{
+  "name": "academic-skills",
+  "version": "0.1.0",
+  "description": "Skills that make life easier when writing a thesis.",
+  "author": {
+    "name": "chrsBa"
+  },
+  "homepage": "https://github.com/chrsBa/academic-skills",
+  "repository": "https://github.com/chrsBa/academic-skills",
+  "license": "MIT",
+  "keywords": ["academic", "thesis", "writing"]
+}

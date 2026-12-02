@@ -1,0 +1,18 @@
+{
+  "name": "academic-skills",
+  "owner": {
+    "name": "chrsBa"
+  },
+  "metadata": {
+    "description": "Claude Code skills for academic and thesis writing."
+  },
+  "plugins": [
+    {
+      "name": "academic-skills",
+      "source": "./",
+      "description": "Skills that make life easier when writing a thesis.",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}
